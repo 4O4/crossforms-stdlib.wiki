@@ -1,3 +1,5 @@
+# Getting started
+
 ## Installation
 
 1. Build `XX_STDLIB.pll` library from sources or get the prebuilt one from `forms/libraries/XX_STDLIB/dist` folder
@@ -21,7 +23,9 @@ In case you need to use local installation of DevSuite to edit or compile some m
 
     1. Open `crossforms-module.json` file in some ditor
     2. Add `XX_STDLIB` string to `dependencies.libraries` array like this:
-
+    
+    <br>
+    
     ``` json
     {
         "name": "CUSTOM",
@@ -41,6 +45,8 @@ In case you need to use local installation of DevSuite to edit or compile some m
 
     1. Open `META-PLL` file in some editor
     2. Add `.attach LIBRARY XX_STDLIB END NOCONFIRM` at the top (below existing `.attach` commands):
+
+    <br>
 
     ```
     .attach LIBRARY APPCORE END NOCONFIRM
