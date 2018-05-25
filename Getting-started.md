@@ -1,5 +1,3 @@
-# Getting started
-
 ## Installation
 
 1. Build `XX_STDLIB.pll` library from sources or get the prebuilt one from `forms/libraries/XX_STDLIB/dist` folder
