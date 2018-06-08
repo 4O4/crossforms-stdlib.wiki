@@ -1,21 +1,4 @@
-# Getting started
-
-## Installation
-
-1. Build `XX_STDLIB.pll` library from sources or get the prebuilt one from `forms/libraries/XX_STDLIB/dist` folder
-2. Upload the whole project folder to EBS Application Server
-3. Launch `./install.sh` and answer **Y** when prompted 
-
-## Local dev environment setup
-
-In case you need to use local installation of DevSuite to edit or compile some module / library which depends on STDLIB, do one of the following:
-
-- adjust `FORMS_PATH` to point to the `crossforms-stdlib/forms/libraries/XX_STDLIB/dist` folder
-- copy `XX_STDLIB.pll` to one of the folders listed in `FORMS_PATH` and keep it up to date
-
-`FORMS_PATH` is either an environment variable on Linux or registry key on Windows.
-
-## Project setup
+# Usage: Project setup
 
 1. Add dependency to your library
 
