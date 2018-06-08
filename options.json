@@ -8,9 +8,9 @@
     "order": [
       "Home.md",
       "Installation.md",
-      "DevSuite configuration.md",
-      "Usage--Project setup.md",
-      "Usage--Event handling.md",
+      "DevSuite-configuration.md",
+      "Usage--Project-setup.md",
+      "Usage--Event-handling.md",
       "FAQ.md"
     ]
   },
